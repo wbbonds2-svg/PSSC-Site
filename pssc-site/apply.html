@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to Apply | PSSC Foundation</title>
+  <meta name="description" content="Apply for a PSSC Foundation scholarship. Checklist, recommendation forms and the online application for the class of 2027, due May 2.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html" aria-label="PSSC Foundation home">
+        <span class="brand-mark" aria-hidden="true">P</span>
+        <span class="brand-text"><span class="brand-name">PSSC Foundation</span><span class="brand-sub">Puget Sound Skills Center</span></span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="scholarships.html">Scholarships</a>
+        <a href="apply.html" aria-current="page">How to apply</a>
+        <a href="about.html">About</a>
+        <a href="board.html">Board</a>
+        <a href="contact.html">Contact</a>
+        <a class="btn" href="donate.html">Donate</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section page-header">
+      <div class="container">
+        <div class="stack gap-20 narrow">
+          <p class="eyebrow">How to apply</p>
+          <h1>Apply for a PSSC Foundation scholarship</h1>
+          <p class="lead">Applications for the class of 2027 are due May 2. Incomplete applications can’t be accepted, so check everything below before you submit.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section flush-top">
+      <div class="container apply-layout">
+        <div class="apply-side">
+          <div class="card gap-20">
+            <p class="eyebrow">Before you start</p>
+            <div class="check-item"><span class="check-num">1</span><div><p class="check-title">Choose one scholarship</p><p>You can apply for only one. See all awards on the <a class="text-link" href="scholarships.html">Scholarships page</a>.</p></div></div>
+            <div class="check-item"><span class="check-num">2</span><div><p class="check-title">PSSC teacher recommendation</p><p>Ask a PSSC teacher to fill out the Teacher Recommendation form.</p></div></div>
+            <div class="check-item"><span class="check-num">3</span><div><p class="check-title">Character recommendation</p><p>Ask a teacher or mentor to fill out the Character Recommendation form.</p></div></div>
+            <div class="check-item"><span class="check-num">4</span><div><p class="check-title">Albrecht applicants only</p><p>Write a short essay: at least four paragraphs, 500 words or less.</p></div></div>
+          </div>
+          <div class="card gap-8">
+            <p class="eyebrow" style="margin-bottom:8px">Forms to download</p>
+            <!-- TODO: put the PDFs in /forms and change each <span class="download"> to <a class="download" href="forms/FILE.pdf" download> -->
+            <span class="download">PSSC Teacher Recommendation (PDF) <span class="arrow" aria-hidden="true">↓</span></span>
+            <span class="download">Character Recommendation (PDF) <span class="arrow" aria-hidden="true">↓</span></span>
+            <span class="download">Scholarship Payment Form (PDF) <span class="arrow" aria-hidden="true">↓</span></span>
+          </div>
+        </div>
+
+        <div class="card apply-main">
+          <h2>Application</h2>
+          <p>Fields marked * are required.</p>
+          <!-- Replace YOUR_FORM_ID with your Formspree form ID (see README.md) -->
+          <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST" data-ajax data-success="Thanks! Your application was sent. We’ll email you if anything is missing.">
+            <input type="hidden" name="_subject" value="New scholarship application">
+            <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <div class="field"><label for="a-name">Full name *</label><input id="a-name" name="name" required autocomplete="name" placeholder="First and last name"></div>
+            <div class="field-row">
+              <div class="field"><label for="a-email">Email *</label><input id="a-email" name="email" type="email" required autocomplete="email" placeholder="you@example.com"></div>
+              <div class="field"><label for="a-phone">Phone</label><input id="a-phone" name="phone" type="tel" autocomplete="tel" placeholder="(206) 555-0123"></div>
+            </div>
+            <div class="field"><label for="a-address">Street address *</label><input id="a-address" name="address" required autocomplete="street-address"></div>
+            <div class="field-row">
+              <div class="field"><label for="a-city">City *</label><input id="a-city" name="city" required autocomplete="address-level2"></div>
+              <div class="field" style="flex-basis:90px"><label for="a-state">State *</label><input id="a-state" name="state" required autocomplete="address-level1" placeholder="WA"></div>
+              <div class="field" style="flex-basis:110px"><label for="a-zip">ZIP *</label><input id="a-zip" name="zip" required autocomplete="postal-code" inputmode="numeric"></div>
+            </div>
+            <div class="field-row">
+              <div class="field"><label for="a-program">PSSC program *</label><input id="a-program" name="program" required placeholder="e.g. Welding, Fire Services"></div>
+              <div class="field"><label for="a-school">Sending high school *</label><input id="a-school" name="high_school" required></div>
+            </div>
+            <div class="field"><label for="a-scholarship">Scholarship you’re applying for *</label><input id="a-scholarship" name="scholarship" required placeholder="Pick one from the Scholarships page"></div>
+            <div class="field"><label for="a-essay">Tell us about yourself and your plans *</label><textarea id="a-essay" name="essay" required placeholder="Your goals after graduation, what you’ve learned at PSSC, and how this scholarship would help. Albrecht applicants: paste your essay here."></textarea></div>
+            <button class="btn block" type="submit">Submit application</button>
+            <p class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <p class="footer-name">PSSC Foundation</p>
+          <p>Helping students gain the skills and knowledge for success in college, career and citizenship through scholarships, funding initiatives and community partnerships.</p>
+        </div>
+        <div class="stack gap-12">
+          <p class="eyebrow">Get in touch</p>
+          <a class="text-link" href="contact.html">Send us a message</a>
+          <p>Serving Highline, Federal Way, Tukwila and Tahoma students</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year">2026</span> Puget Sound Skills Center Foundation</span>
+        <span>501(c)(3) · EIN 91-1665008 · UBI 601 560 441</span>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/main.js"></script>
+</body>
+</html>

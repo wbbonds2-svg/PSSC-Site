@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | PSSC Foundation</title>
+  <meta name="description" content="Contact the Puget Sound Skills Center Foundation about scholarships, donating or sponsoring an award.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html" aria-label="PSSC Foundation home">
+        <span class="brand-mark" aria-hidden="true">P</span>
+        <span class="brand-text"><span class="brand-name">PSSC Foundation</span><span class="brand-sub">Puget Sound Skills Center</span></span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="scholarships.html">Scholarships</a>
+        <a href="apply.html">How to apply</a>
+        <a href="about.html">About</a>
+        <a href="board.html">Board</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+        <a class="btn" href="donate.html">Donate</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section page-header">
+      <div class="container">
+        <div class="stack gap-20 narrow">
+          <p class="eyebrow">Contact</p>
+          <h1>Get in touch</h1>
+          <p class="lead">Questions about scholarships, donating or sponsoring an award? Send us a message. We’re a volunteer board, so give us a few days to reply.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section flush-top">
+      <div class="container split" style="gap:48px">
+        <div class="card" style="flex-grow:1.6;padding:36px">
+          <!-- Replace YOUR_FORM_ID with your Formspree form ID (see README.md) -->
+          <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST" data-ajax data-success="Thanks! We got your message and will reply soon.">
+            <input type="hidden" name="_subject" value="New message from the PSSC Foundation website">
+            <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <div class="field"><label for="c-name">Name *</label><input id="c-name" name="name" required autocomplete="name"></div>
+            <div class="field"><label for="c-email">Email *</label><input id="c-email" name="email" type="email" required autocomplete="email" placeholder="you@example.com"></div>
+            <div class="field"><label for="c-role">I’m a…</label><input id="c-role" name="role" placeholder="Student, parent, donor, sponsor, teacher…"></div>
+            <div class="field"><label for="c-message">Message *</label><textarea id="c-message" name="message" required placeholder="How can we help?"></textarea></div>
+            <button class="btn block" type="submit">Send message</button>
+            <p class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+        <div class="stack gap-28" style="max-width:380px">
+          <div class="stack gap-8"><h3>Students</h3><p>Questions about eligibility or your application? Your PSSC counselor can help too.</p></div>
+          <div class="stack gap-8"><h3>Donors &amp; sponsors</h3><p>We’d love to talk about funding an award or naming a scholarship.</p></div>
+          <div class="stack gap-8"><h3>Foundation details</h3><p>Puget Sound Skills Center Foundation · 501(c)(3) · EIN 91-1665008 · UBI 601 560 441</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <p class="footer-name">PSSC Foundation</p>
+          <p>Helping students gain the skills and knowledge for success in college, career and citizenship through scholarships, funding initiatives and community partnerships.</p>
+        </div>
+        <div class="stack gap-12">
+          <p class="eyebrow">Get in touch</p>
+          <a class="text-link" href="contact.html">Send us a message</a>
+          <p>Serving Highline, Federal Way, Tukwila and Tahoma students</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year">2026</span> Puget Sound Skills Center Foundation</span>
+        <span>501(c)(3) · EIN 91-1665008 · UBI 601 560 441</span>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/main.js"></script>
+</body>
+</html>
